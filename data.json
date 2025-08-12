@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "First again",
+    "content": "blog content update",
+    "createdBy": "rish",
+    "createdAt": "2025-08-12T10:45:12.345Z",
+    "updatedBy": "abc",
+    "updatedAt": "2025-08-12T12:15:27.981Z"
+  },
+  {
+    "id": 2,
+    "title": "Second Post",
+    "content": "This is the second blog post.",
+    "createdBy": "abcd",
+    "createdAt": "2025-08-12T10:45:12.345Z",
+    "updatedBy": "abcd",
+    "updatedAt": "2025-08-12T11:45:12.345Z"
+  },
+  {
+    "id": 3,
+    "title": "title1",
+    "content": "blog content1",
+    "createdBy": "rish",
+    "createdAt": "2025-08-12T12:14:35.298Z",
+    "updatedBy": "rishabh",
+    "updatedAt": "2025-08-12T12:14:35.298Z"
+  },
+  {
+    "id": 4,
+    "title": "title2",
+    "content": "blog content2",
+    "createdBy": "rish1",
+    "createdAt": "2025-08-12T12:14:55.971Z",
+    "updatedBy": "rishabh1",
+    "updatedAt": "2025-08-12T12:14:55.971Z"
+  },
+  {
+    "id": 5,
+    "title": "title4",
+    "content": "blog content2",
+    "createdBy": "rish1",
+    "createdAt": "2025-08-12T12:15:36.264Z",
+    "updatedBy": "rishabh1",
+    "updatedAt": "2025-08-12T12:15:36.264Z"
+  },
+  {
+    "id": 6,
+    "title": "title5",
+    "content": "blog content2",
+    "createdBy": "rish1",
+    "createdAt": "2025-08-12T12:17:58.083Z",
+    "updatedBy": "rishabh1",
+    "updatedAt": "2025-08-12T12:17:58.083Z"
+  }
+]
